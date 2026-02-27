@@ -18,8 +18,12 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Ametista Shop | Pedras Naturais em Vitória da Conquista",
+  title: "Ametista Shop | Pedras Naturais & Revestimentos",
   description: "Especialistas em pedras naturais, quartzos e revestimentos de alto padrão. Localizada em Vitória da Conquista, Bahia.",
+  icons: {
+    icon: "/favicon.png",
+    apple: "/favicon.png",
+  },
 };
 
 import { Toaster } from "@/components/ui/sonner";

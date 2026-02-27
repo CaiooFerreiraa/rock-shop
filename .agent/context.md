@@ -20,3 +20,4 @@ Ametista Shop - Uma loja de pedras naturais localizada em Vitória da Conquista,
 
 ## Histórico de Decisões
 - Inicialização do projeto seguindo o workflow /fullstack.
+- Melhoria do sistema de notificações (toast) para garantir legibilidade e estética premium (serif + bordas retas).

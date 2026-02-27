@@ -158,14 +158,29 @@ export default function Home() {
                               price: product.price,
                               image: product.image
                             });
-                            toast.success(`${product.name} adicionado ao carrinho!`, {
-                              description: "Veja o item no seu carrinho no topo da página.",
-                              style: {
-                                background: "var(--background)",
-                                color: "var(--foreground)",
-                                border: "1px solid var(--primary)",
-                              },
-                            });
+                            toast.success(
+                              <div className="flex flex-col gap-1">
+                                <span className="font-serif font-bold italic text-lg leading-tight">
+                                  {product.name}
+                                </span>
+                                <span className="text-sm font-sans tracking-tight opacity-90">
+                                  adicionado ao carrinho!
+                                </span>
+                              </div>,
+                              {
+                                description: "Acesse seu carrinho no topo da página para finalizar.",
+                                duration: 4000,
+                                action: {
+                                  label: "Fechar",
+                                  onClick: () => { },
+                                },
+                                classNames: {
+                                  toast: "group-[.toaster]:bg-background group-[.toaster]:text-foreground group-[.toaster]:border-primary/50 group-[.toaster]:shadow-2xl group-[.toaster]:rounded-none group-[.toaster]:p-6",
+                                  description: "group-[.toaster]:text-muted-foreground group-[.toaster]:text-xs group-[.toaster]:mt-2",
+                                  actionButton: "group-[.toast]:bg-primary group-[.toast]:text-primary-foreground group-[.toast]:rounded-none group-[.toast]:text-xs group-[.toast]:px-4 group-[.toast]:h-8",
+                                },
+                              }
+                            );
                           }}
                         >
                           <ShoppingBag className="w-5 h-5" /> Adicionar ao Carrinho
